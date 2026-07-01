@@ -1,0 +1,21 @@
+Day,Product,Category,Price,Quantity_Sold,Revenue
+1,T-Shirt,Men,250,18,4500
+2,Jeans,Women,500,12,6000
+3,Jacket,Men,800,8,6400
+4,Dress,Women,700,10,7000
+5,Kids T-Shirt,Kids,180,20,3600
+6,Kids Pants,Kids,220,16,3520
+7,T-Shirt,Men,250,20,5000
+8,Jeans,Women,500,14,7000
+9,Jacket,Men,800,9,7200
+10,Dress,Women,700,11,7700
+11,Kids T-Shirt,Kids,180,22,3960
+12,Kids Pants,Kids,220,18,3960
+13,T-Shirt,Men,250,21,5250
+14,Jeans,Women,500,15,7500
+15,Jacket,Men,800,10,8000
+16,Dress,Women,700,12,8400
+17,Kids T-Shirt,Kids,180,24,4320
+18,Kids Pants,Kids,220,19,4180
+19,T-Shirt,Men,250,23,5750
+20,Dress,Women,700,13,9100
